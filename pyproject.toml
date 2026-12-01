@@ -29,10 +29,10 @@ classifiers = [
   "Topic :: Multimedia :: Graphics",
   "Topic :: Utilities",
 ]
-dependencies = ["pydantic>=2.13.4", "typer>=0.26.7", "rich>=15.0.0"]
+dependencies = ["pydantic>=2.14.4", "typer>=0.29.3", "rich>=15.0.0"]
 
 [project.optional-dependencies]
-dev = ["ruff>=0.15.16", "mypy>=2.1.0", "pytest>=9.0.3", "pytest-cov>=7.1.0"]
+dev = ["ruff>=0.17.6", "mypy>=2.4.1", "pytest>=9.2.0", "pytest-cov>=7.1.0"]
 
 [project.scripts]
 qr-code-generator = "qr_code_generator.cli:app"
